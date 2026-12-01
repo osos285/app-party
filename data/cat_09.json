@@ -1,0 +1,42 @@
+[
+  {
+    "card_id": "c09_001",
+    "category_id": "cat_09",
+    "category_name": "وصف الكلمة بدون الممنوع",
+    "ui_mode": "taboo_teams",
+    "main_prompt": "بحر",
+    "forbidden_words": ["رملة", "شماسي", "مياه زرقاء"],
+    "required_count": 3,
+    "points": 1
+  },
+  {
+    "card_id": "c09_002",
+    "category_id": "cat_09",
+    "category_name": "وصف الكلمة بدون الممنوع",
+    "ui_mode": "taboo_teams",
+    "main_prompt": "سينما",
+    "forbidden_words": ["فيلم", "فشار", "شاشة"],
+    "required_count": 2,
+    "points": 1
+  },
+  {
+    "card_id": "c09_003",
+    "category_id": "cat_09",
+    "category_name": "وصف الكلمة بدون الممنوع",
+    "ui_mode": "taboo_teams",
+    "main_prompt": "قهوة",
+    "forbidden_words": ["فنجان", "بن", "كافيين"],
+    "required_count": 1,
+    "points": 1
+  },
+  {
+    "card_id": "c09_004",
+    "category_id": "cat_09",
+    "category_name": "وصف الكلمة بدون الممنوع",
+    "ui_mode": "taboo_teams",
+    "main_prompt": "ملعب كرة قدم",
+    "forbidden_words": ["كورة", "جول", "حكم"],
+    "required_count": 2,
+    "points": 1
+  }
+]

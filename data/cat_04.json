@@ -1,0 +1,35 @@
+[
+  {
+    "card_id": "cat04_001",
+    "category_id": "cat_04",
+    "category_name": "معلومات عامة",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "trivia_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "ما هو أكبر كوكب في المجموعة الشمسية؟",
+    "answer": "المشتري"
+  },
+  {
+    "card_id": "cat04_002",
+    "category_id": "cat_04",
+    "category_name": "معلومات عامة",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "trivia_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "كم عدد عظام جسم الإنسان البالغ في الحالة الطبيعية؟",
+    "answer": "206 عظمة"
+  },
+  {
+    "card_id": "cat04_003",
+    "category_id": "cat_04",
+    "category_name": "معلومات عامة",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "trivia_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "ما هي عاصمة اليابان؟",
+    "answer": "طوكيو"
+  }
+]

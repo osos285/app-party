@@ -1,0 +1,600 @@
+[
+  {
+    "card_id": "السؤال الاول ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«روح هات الكيس يا شيبه»",
+    "answer": "ابراهيم البيض :"
+    
+  },
+ {
+    "card_id": "السؤال الثاني ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«عمل اي ده عشان يبقي بيه (اكيد اشترا جاكيت جلد)»",
+    "answer": "اوعي وشك"
+  },
+  {
+    "card_id": "السؤال الثالث ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اهي قناه الجزيره وصلت»",
+    "answer": "ابو علي "
+   
+  },
+  {
+    "card_id": "السؤال الرابع ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«هي دي بوسي ملاك الرحمه »",
+    "answer": "صباحو كدب"
+    
+  },
+  {
+    "card_id": "السؤال الخامس ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اعقلو الكلمه»",
+    "answer": "الباشا تلميذ"
+    
+  },
+  {
+    "card_id": "السؤال السادس ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«طب يا سيدي شكرا»",
+    "answer": "كتكوت"
+    
+  },
+  {
+    "card_id": "السؤال السابع ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«هو ده الخطيب اهلا بيبو»",
+    "answer": "الفرن"
+    
+  },
+  {
+    "card_id": "السؤال الثامن  ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«فتشني فتش »",
+    "answer": "ابن حميدو"
+   
+  },
+  {
+    "card_id": "السؤال التاسع ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«نحن نختلف عن الاخرون خالص»",
+    "answer": "قي محطه مصر"
+   
+  },
+  {
+    "card_id": "السؤال العاشر ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انا ابن بس الزمان لطني »",
+    "answer": "اتش دبور"
+   
+  },
+  {
+    "card_id": "السؤال الاحد عشر ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اضرب كمان عايز اتوب »",
+    "answer": "ذكي شان"
+    
+  },
+  {
+    "card_id": "السؤال الثاني عشر ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«شيشه يا نها»",
+    "answer": "عيال حبيبه"
+    
+  },
+  {
+    "card_id": "السؤال الثالث عشر  ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«يا جدعان والله الضرب ده سبب قصري »",
+    "answer": "فول الصين العظيم"
+
+  },
+  {
+    "card_id": "السؤال الرابع عشر ",
+    "category_id": "cat_01",
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«دا انت طلعت وسخ وساخه»",
+    "answer": "جزيره الشيطان"
+   
+  },
+  {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«احنا شعب انتصر في حرب 73 سنه 6 اكتوبر »",
+    "answer": "فيلم : كلمني شكرا"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«بقولك ان شاء الله انت اي مجوسي »",
+    "answer": "فيلم : الدشاش"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«وانا اللي فاكرك مؤدبه »",
+    "answer": "فيلم : اللمبي"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اوعي تنام يا يحي  »",
+    "answer": "فيلم الفيل الازرق"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انت عارف احنا جايبينك معانا ليه ..اه عشان بخلص قدام الجون..لا عشان انت صاحب الكورة »",
+    "answer": "فيلم: الحرب العالميه التالته"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«هاتولي الكلب ده  »",
+    "answer": "فيلم : اللي بالي بالك"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«عمي ظلم وشغل ظلم دا كده ظلم ظلم ظلم  »",
+    "answer": "فيلم : اطلعولي بره"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«دا انت ابني يا ابني حد يكره ابنو »",
+    "answer": "فيلم : كلاشنكوف"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«دا انا خايف اروح الاقي نفسي مخلف منها عيلين »",
+    "answer": "فيلم : رمضان مبروك ابو العلمين"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«دا انت حبيبي من ايام الجيزه »",
+    "answer": "عريس من جهه امنيه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«يا استاذ لمبي لمبي نفسك شويه »",
+    "answer": "فيلم : الناظر"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«الشريط هيموتني يا معتز »",
+    "answer": "فيلم : ظرف طارق"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«امك ولا رحاب يا طه  »",
+    "answer": "فيلم : وش اجرام"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "« ابنك دخلو ميه ونور يا حج ...يعني اروح اقدملو علي عداد  »",
+    "answer": "فيلم : كركر"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«المعلم ابو لبده كبير اللبلالالاليييه »",
+    "answer": "فيلم : اتش دبور"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "« سيب الشاكيت »",
+    "answer": "فيلم : عسل اسود"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انا هتصيف ..:اتصيفي جنب اي جدار  »",
+    "answer": "فيلم : احلام الفتي الطائش"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«متشكرين يا ام ساميه ...يا حاره وسخه »",
+    "answer": "فيلم : ياباني اصلي"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«الليله يا عمده ......هي حبكت  »",
+    "answer": "فيلم : الزوجه التانيه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«الدستور بيدي الحق لكل مواطن انو يقلع »",
+    "answer": "فيلم : ابو علي "
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انا محدش ضربني كده قبل كده  »",
+    "answer": "فيلم : غبي منه فيه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انسان الغاب طويل الناب  »",
+    "answer": "فيلم : ابن حميدو"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«هو بعينه بغباوته بشكله العكر »",
+    "answer": "فيلم : اسماعيل ياسين في الاسطول"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«يالك من شنقيط »",
+    "answer": "فيلم : السفيره عزيزه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«بلدي طنطا وان احب اعيش اونطه »",
+    "answer": "فيلم : لصوص لكن ظرفاء"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "« عايز تحتفل بالالتصاق يا صايع يا ملتصق»",
+    "answer": "فيلم : عبود علي الحدود"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«ما تهدي اعضائك يا عمنا »",
+    "answer": "فيلم : كلمني شكرا"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«يا ناس يا لوكال يا شعبيين »",
+    "answer": "فيلم : اتش دبور"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«ماشي يا خال هجتله واديك رنه  »",
+    "answer": "فيلم : عسكر في المعسكر"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«بقولك جمجمتو لوز اللوز والشاسيه بتاعها حنين وهتطبع معانا علي اي قالب  »",
+    "answer": "فيلم : لاتراجع ولا استسلام"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«قفل ليه هو انهارده الجمعه »",
+    "answer": "فيلم :ظرف طارق"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اي اللي جاب القلعه جنب البحر  »",
+    "answer": "فيلم : عوكل"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«هو كله ضرب ضرب مفيش شتيمه »",
+    "answer": "فيلم :الناظر"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«انا بدور علي شغل 24 ساعه لدرجه اني مش لاقي وقت اشتغل  »",
+    "answer": "فيلم : وش اجرام"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«احلي من الشرف مفيش  »",
+    "answer": "فيلم : احبك يا حسن"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "« قطيعه محدش بياكلها بالساهل»",
+    "answer": "فيلم :ريا وسكينه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«الدنيا مليانه ناس حلوه بس الحظ بيحدف علينا بهايم »",
+    "answer": "فيلم :الفرن"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«زكريا الدرديري مدرس رياضيات وفرنساوي »",
+    "answer": "فيلم :الناظر"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«وانت تشيل هم بكره ليه مش يمكن ربنا ياخدك »",
+    "answer": "فيلم : رصيف نمره خمسه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«متأمنش لحد غير امك ولو ابوك طلجها متامنلهاش »",
+    "answer": "فيلم : صعيدي في الجامعه الامريكيه"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«مش يمكن لما اجرب اطلع بعرف  »",
+    "answer": "فيلم : لاتراجع ولا استسلام"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«بوز جزمتك يدل علي انوثه طاغيه »",
+    "answer": "فيلم : مطار الحب"
+   
+  },
+   {
+    "category_name": "الإيفيه من فيلم إيه؟",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "quote_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«ثانيه واحده هروح اتحزم واجيلك »",
+    "answer": "فيلم : ليلي بنت الاكابر"
+   
+  }
+
+]

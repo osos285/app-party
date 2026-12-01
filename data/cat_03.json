@@ -1,0 +1,74 @@
+[
+  {
+    "card_id": "cat03_001",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«اللي يشتري يتفرج...»",
+    "answer": "«...واللي يتفرج يشتري»",
+    "": "من الجمل الشائعة في الأسواق والبياعين بأجواء خفيفة وسريعة."
+  },
+  {
+    "card_id": "cat03_002",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«على رمش عيونها...»",
+    "answer": "«...أنا جيت وحبيبي جاني»",
+    "": "من أشهر الأغاني الكلاسيكية التي يسهل تمييزها في القعدات."
+  },
+  {
+    "card_id": "cat03_003",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«يا واد يا تقيل...»",
+    "answer": "«...يا مجنني»",
+    "": "من أغاني سعاد حسني الشهيرة ذات الإيقاع السريع."
+  },
+  {
+    "card_id": "cat03_004",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«العين بالعين...»",
+    "answer": "«...والسن بالسن والبادي أظلم»",
+    "": "مقولة مأثورة معروفة بتعبر عن الرد بالمثل."
+  },
+  {
+    "card_id": "cat03_005",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«أهلاً بالعيد...»",
+    "answer": "«...مرحباً مرحباً بالعيد»",
+    "": "من أشهر أغاني المناسبات والأعياد في الثقافة العربية."
+  },
+  {
+    "card_id": "cat03_006",
+    "category_id": "cat_03",
+    "category_name": "كمّل الجملة أو الأغنية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "complete_phrase",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "«الصبر مفتاح...»",
+    "answer": "«...الفرج»",
+    "": "حكمة قصيرة ومباشرة مناسبة لجولات التحدي السريعة."
+  }
+]

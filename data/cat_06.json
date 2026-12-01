@@ -1,0 +1,35 @@
+[
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مثّل بدون ولا كلمة: شخص يحاول يمسك بالون طاير لفوق",
+    "answer": "محاولة إمساك بالون طائر"
+  },
+  {
+    "card_id": "cat06_002",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مثّل بدون كلام: واحد صحى متأخر جداً على معاد مهم وبيجري يلبس",
+    "answer": "الاستيقاظ متأخراً واللحاق بمعاد"
+  },
+  {
+    "card_id": "cat06_003",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مثّل بدون كلام: شخص بياكل أكل حراق جداً ومش قادر يستحمل",
+    "answer": "أكل فلفل/طعام حار جداً"
+  }
+]
