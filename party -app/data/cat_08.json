@@ -1,0 +1,35 @@
+[
+  {
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: لمس الأنف بطرف الإصبع — الكل عارفها إلا لاعب واحد، والأسئلة متبادلة بينكم لحد ما يكتشفها",
+    "answer": "لمس الأنف"
+  },
+  {
+    "card_id": "cat08_002",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: شرب كوب ميه ببطء شديد — الكل عارفها إلا لاعب واحد، والأسئلة متبادلة بينكم لحد ما يكتشفها",
+    "answer": "شرب الماء ببطء"
+  },
+  {
+    "card_id": "cat08_003",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: التربيع/تعديل الياقة أو الأكمام — الكل عارفها إلا لاعب واحد، والأسئلة متبادلة بينكم لحد ما يكتشفها",
+    "answer": "تعديل الياقة أو الأكمام"
+  }
+]

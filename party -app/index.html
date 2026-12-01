@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>لعبة الحفلات 🎬</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== شاشة البداية ========== -->
+  <main id="screen-setup" class="screen">
+    <header class="hero">
+      <div class="hero-emoji">🎬</div>
+      <h1>لعبة الحفلات</h1>
+      <p>اختار الفئة، وزّع الفرق، وابدأ الضحك</p>
+    </header>
+
+    <section class="panel">
+      <h2>١. اختار الفئة</h2>
+      <div id="categories" class="categories"></div>
+    </section>
+
+    <section class="panel">
+      <h2>٢. الفرق</h2>
+      <div class="row">
+        <span>عدد الفرق</span>
+        <div class="stepper">
+          <button id="teams-minus" type="button" aria-label="تقليل">−</button>
+          <output id="teams-count">2</output>
+          <button id="teams-plus" type="button" aria-label="زيادة">+</button>
+        </div>
+      </div>
+      <div id="team-inputs" class="team-inputs"></div>
+    </section>
+
+    <section class="panel">
+      <h2>٣. عدد الجولات</h2>
+      <div class="row">
+        <span>كل فريق يلعب</span>
+        <select id="rounds">
+          <option value="1">دور واحد</option>
+          <option value="2" selected>دورين</option>
+          <option value="3">٣ أدوار</option>
+          <option value="4">٤ أدوار</option>
+          <option value="5">٥ أدوار</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="load-error" class="error-box" hidden>
+      <p id="load-error-text"></p>
+      <label class="btn btn-ghost file-btn">
+        📂 اختار ملف الـ JSON يدوياً
+        <input id="file-input" type="file" accept=".json,application/json" hidden />
+      </label>
+    </div>
+
+    <button id="btn-start" class="btn btn-primary btn-big" type="button">🎟️ ابدأ اللعب</button>
+  </main>
+
+  <!-- ========== شاشة اللعب ========== -->
+  <main id="screen-game" class="screen" hidden>
+    <header class="game-top">
+      <div class="turn">
+        <span class="turn-label">دور فريق</span>
+        <strong id="turn-team" class="turn-team">—</strong>
+        <small id="turn-round" class="turn-round"></small>
+      </div>
+      <div id="timer" class="timer" role="timer" aria-live="off">
+        <svg viewBox="0 0 100 100" class="timer-ring" aria-hidden="true">
+          <circle class="ring-bg" cx="50" cy="50" r="44"></circle>
+          <circle id="ring-fg" class="ring-fg" cx="50" cy="50" r="44"></circle>
+        </svg>
+        <span id="timer-text">60</span>
+      </div>
+      <div class="top-actions">
+        <button id="btn-sound" class="icon-btn" type="button" title="الصوت">🔊</button>
+        <button id="btn-pause" class="icon-btn" type="button" title="إيقاف مؤقت">⏸️</button>
+      </div>
+    </header>
+
+    <div class="card-meta">
+      <span id="card-counter"></span>
+      <span id="card-points" class="badge"></span>
+    </div>
+
+    <section class="stage">
+      <div id="card" class="card" tabindex="0" role="button" aria-label="اضغط لقلب الكارت">
+        <div class="card-inner">
+          <!-- الوجه الأمامي: السؤال -->
+          <article class="face face-front ticket">
+            <div class="ticket-main">
+              <div class="ticket-head">
+                <span>🎟️ ADMIT ONE</span>
+                <span id="front-cat" class="ticket-cat"></span>
+              </div>
+              <p id="front-prompt" class="ticket-prompt"></p>
+              <div class="ticket-foot">اضغط لإظهار الإجابة 👆</div>
+            </div>
+            <div class="ticket-stub"><span id="front-id">#</span></div>
+          </article>
+          <!-- الوجه الخلفي: الإجابة -->
+          <article class="face face-back ticket">
+            <div class="ticket-main">
+              <div class="ticket-head">
+                <span>🎬 الإجابة</span>
+                <span id="back-cat" class="ticket-cat"></span>
+              </div>
+              <p id="back-answer" class="ticket-answer"></p>
+              <p id="back-extra" class="ticket-extra"></p>
+            </div>
+            <div class="ticket-stub"><span>✔</span></div>
+          </article>
+        </div>
+      </div>
+      <div id="toast" class="toast" hidden></div>
+    </section>
+
+    <section class="controls">
+      <button id="btn-correct" class="btn btn-ok" type="button">✅ إجابة صحيحة <small>+1</small></button>
+      <button id="btn-reveal" class="btn btn-gold" type="button">👁️ إظهار الإجابة</button>
+      <button id="btn-skip" class="btn btn-ghost" type="button">⏭️ تخطي / التالي</button>
+      <button id="btn-undo" class="btn btn-mini" type="button">↩️ تراجع عن آخر نقطة</button>
+    </section>
+
+    <section class="panel scoreboard">
+      <h3>🏆 لوحة النقاط</h3>
+      <ol id="scoreboard" class="score-list"></ol>
+      <button id="btn-finish" class="btn btn-mini danger" type="button">إنهاء اللعبة الآن</button>
+    </section>
+
+    <!-- غطاء الاستعداد / نهاية الدور -->
+    <div id="overlay" class="overlay" hidden>
+      <div class="overlay-box">
+        <div id="overlay-emoji" class="overlay-emoji">🎬</div>
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+        <ol id="overlay-board" class="score-list compact"></ol>
+        <button id="overlay-btn" class="btn btn-primary btn-big" type="button"></button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== شاشة النتيجة ========== -->
+  <main id="screen-final" class="screen" hidden>
+    <header class="hero">
+      <div class="hero-emoji">🏆</div>
+      <h1>النتيجة النهائية</h1>
+      <p id="winner-line"></p>
+    </header>
+    <section class="panel">
+      <ol id="final-board" class="score-list big"></ol>
+    </section>
+    <div class="final-actions">
+      <button id="btn-again" class="btn btn-primary btn-big" type="button">🔁 العب تاني بنفس الفرق</button>
+      <button id="btn-home" class="btn btn-ghost" type="button">🏠 الرئيسية</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
