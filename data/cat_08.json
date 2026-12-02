@@ -504,6 +504,73 @@
     "points": 1,
     "main_prompt": "الحركة السرية: اتكلم بصوت عالي في اول السؤال ووطي في الاخر والعكس  ",
     "answer": " تعلية وتوطية الصوت"
+  },
+  {
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: اضحك في اخر السؤال  ",
+    "answer": "الضحك في اخر السؤال"
+  },
+{
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: بص في السقف وانت بتسأل   ",
+    "answer": " النظر في السقف  "
+  },
+{
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: اذكر اي حاجه ليها علاقه بالايام والشهور   ",
+    "answer": " الايام والشهور  "
+  },
+{
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: بص علي اقرب حاجه موجوده فوق اللي بيجاوب  ",
+    "answer": "  النظر علي اقرب حاجه فوق الراس"
+  },
+{
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية:بص في تليفونك او اسأل عنه   ",
+    "answer": "  السؤال عن التليفون"
+  },
+{
+    "card_id": "cat08_001",
+    "category_id": "cat_08",
+    "category_name": "الحركة السرية",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "secret_gesture",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "الحركة السرية: بص علي الباب وانت بتسأل  ",
+    "answer": " النظر علي الباب  "
   }
+
 
 ]
