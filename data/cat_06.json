@@ -7,8 +7,7 @@
     "ui_mode": "charades_silent",
     "timer_seconds": 60,
     "points": 1,
-    "main_prompt": "مثّل بدون ولا كلمة: شخص يحاول يمسك بالون طاير لفوق",
-    "answer": "محاولة إمساك بالون طائر"
+    "main_prompt": "  مسلسل (اتنين غيرنا) "
   },
   {
     "card_id": "cat06_002",
@@ -18,8 +17,7 @@
     "ui_mode": "charades_silent",
     "timer_seconds": 60,
     "points": 1,
-    "main_prompt": "مثّل بدون كلام: واحد صحى متأخر جداً على معاد مهم وبيجري يلبس",
-    "answer": "الاستيقاظ متأخراً واللحاق بمعاد"
+    "main_prompt": "مسلسل (نسر الصعيد)"
   },
   {
     "card_id": "cat06_003",
@@ -29,7 +27,599 @@
     "ui_mode": "charades_silent",
     "timer_seconds": 60,
     "points": 1,
-    "main_prompt": "مثّل بدون كلام: شخص بياكل أكل حراق جداً ومش قادر يستحمل",
-    "answer": "أكل فلفل/طعام حار جداً"
+    "main_prompt": "مسلسل (لعبه نيوتن)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (ازمه شرف)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (اكس لارج)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (العطار والسبع بنات)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (بحبك وانا كمان) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(العيون السود) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (الضوء الشارد)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": " فيلم (اكس مراتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (مراتي وزوجتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "   فيلم(كلبي دليلي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (في كل اسبوع يوم جمعه)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (بره المنهج)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (ساكن قصادي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt":" فيلم (صاحب الجلاله)"
+  },{
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (في بيتنا روبوت) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم(انا وابن خالتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (اللعب مع الكبار)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (انا وبابا وماما)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل(الليل واخره)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (مفترق طرق) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(انا والعذاب وهواك) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنيه (بنت السلطان)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنيه (امل حياتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنيه (انت عمري)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية (الحب جاني)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (وبينا معاد)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (صاحب السعادة)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (في بيتنا رجل)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (غريب في بيتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (الواد سيد الشحات)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسرحية (الواد سيد الشغال)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسرحية (بودي جارد)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسرحيه (وجهة نظر)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "   مسرحيه(اخويا هايص وانا لايص)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (حلم العمر)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (طيور الظلام)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (رجب فوق صفيح ساخن)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (صقر وكناريا) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم(لخمه راس) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (جبل الحلال) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (السلم والتعبان) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنيه(قد الايام) "
+  },
+
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية (انت حبيبي) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "  مسرحيه (الدخول بالملابس الرسميه) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "  فيلم (اسد واربع قطط) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (صايع بحر)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (الباب في الباب)   "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (قلب امه) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل(ابن حلال)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (سلطه بلدي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (البيت بيتي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (تفاحة ادم)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "فيلم (قلب الاسد)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (كفر دلهاب)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مسلسل (ولسه بحلم بيوم)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(دور بنفسك)"
+  },
+
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(حلوة يا بلدي)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(بعيد عنك)"
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنية(بتونس بيك) "
+  },
+  {
+    "card_id": "cat06_001",
+    "category_id": "cat_06",
+    "category_name": "بدون كلام",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "charades_silent",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اغنيه(غمازات)"
   }
+
+
 ]

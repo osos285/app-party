@@ -42,11 +42,11 @@ const GAME_CATALOG = [
   {
     id: 'cat_03',
     file: 'data/cat_03.json',
-    title: 'كمّل الجملة أو الأغنية',
+    title: '  كمل  الحكمهّ/المثل / المقوله ',
     icon: '🎵',
     engine: 'pass_the_turn',
     themeColor: '#8b5cf6',
-    rulesTitle: 'طريقة لعب: كمّل الجملة أو الأغنية',
+    rulesTitle: 'طريقة لعب: كمّل المثل أو المقولة',
     rulesSteps: [
       'تختار اللعبة لاعباً عشوائياً ليقرأ بداية الجملة أو مقطع الأغنية.',
       'من يكمل الجملة أو الأغنية بشكل صحيح أولاً يفوز بالجولة.',
@@ -393,15 +393,37 @@ function injectAppStyles() {
       text-align: center;
     }
     .pa-prompt-box {
-      font-size: 1.35rem;
+      font-size: 1.55rem;
       font-weight: 800;
       text-align: center;
-      line-height: 1.6;
-      padding: 24px 16px;
+      line-height: 1.75;
+      padding: 36px 22px;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       background: var(--bg-dark);
-      border-radius: 16px;
+      border-radius: 18px;
       margin: 14px 0;
       border: 1px dashed rgba(255,255,255,0.18);
+    }
+    .pa-answer-box {
+      margin-top: 12px;
+      padding: 24px 18px;
+      min-height: 125px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: rgba(34, 197, 94, 0.14);
+      border: 2px solid #22c55e;
+      border-radius: 16px;
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1.65;
+      color: #86efac;
     }
     .pa-winners-grid {
       display: grid;
@@ -769,10 +791,15 @@ function renderPassTheTurnEngine() {
       <div class="pa-prompt-box">${card.main_prompt || card.answer}</div>
 
       ${card.answer && !isWinkGame ? `
-        <div style="text-align:center; margin-bottom:12px;">
-          <button class="pa-btn pa-btn-sm" id="btn-toggle-ans">
-            ${state.showAnswer ? `✅ الإجابة: ${card.answer}` : '👁️ إظهار الإجابة للمقدم'}
+        <div style="text-align:center; margin-bottom:14px;">
+          <button class="pa-btn pa-btn-sm" id="btn-toggle-ans" style="padding:10px 18px; font-size:0.95rem;">
+            ${state.showAnswer ? '🙈 إخفاء الإجابة' : '👁️ إظهار الإجابة للمقدم'}
           </button>
+          ${state.showAnswer ? `
+            <div class="pa-answer-box">
+              ✅ ${card.answer}
+            </div>
+          ` : ''}
         </div>
       ` : ''}
 
