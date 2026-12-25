@@ -1,0 +1,699 @@
+[
+  {
+    "card_id": "cat02_001",
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (اسامة) في فيلم صاحب صاحبه",
+    "answer": "محمد هنيدي"
+  },
+  {
+    "card_id": "cat02_002",
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (قمر)في فيلم كف القمر؟",
+    "answer": " وفاء عامر"
+  },
+  {
+    "card_id": "cat02_003",
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (الشيخ كرم) في فيلم اكس لارج؟",
+    "answer": "حمزه العيلي"
+  },
+
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "عمرو عبد الجليل كان اسمه ايه في فيلم دكان شحاته",
+    "answer": "كرم غباوه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "عادل امام كان اسمه اي في فيلم المتسول",
+    "answer": "حسنين البرطوشي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم عزت ابو عوف في فيلم الزمهلويه",
+    "answer": "مختار سليم ابو نواس"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم صلاح عبدالله في فيلم الثلاثه يشتغلونها",
+    "answer": "متولي الخولي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم صلاح عبدالله في فيلم عسكر في المعسكر",
+    "answer": "حسن كولونيا"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (مرقص) في فيلم حسن ومرقص",
+    "answer": "عمر الشريف"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم لقاء الخميسي في فيلم عسكر في المعسكر",
+    "answer": "سعديه "
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل شخصيه (الدكتور يحي راشد)في فيلم رعب مصري",
+    "answer": "كريم عبد العزيز"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل شخصيه (خميس كاكا)في فيلم الحرب العالميه التالته",
+    "answer": "احمد فهمي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حسن حسني كان اسمه حسنين الجبالي في فيلم اي",
+    "answer": "عسكر في المعسكر"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم الفنانه زينه في فيلم كابتن هيما",
+    "answer": "مريم"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "(هنا الزاهد) كان اسمها اي في فيلم فاصل من اللحظات اللذيذه",
+    "answer": "دريه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "بيومي فؤاد كان اسمه اي في فيلم كابتن مصر",
+    "answer": "الدكتور جابر"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد سعد كان اسمه اي في فيلم الكنز",
+    "answer": "بشر باشا "
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "علي ربيع كان اسمه اي في مسلسل سك علي اخواتك",
+    "answer": "سويلم سيد سويلم"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسم سهر الصايغ في مسلسل ابن حلال",
+    "answer": "حنان "
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (حسين) في فيلم الحفيد",
+    "answer": "عبد المنعم مدبولي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "في فيلم سمير وشهير وبهير هشام ماجد كان اسمه الثلاثي اي",
+    "answer": "بهير منير الخطير"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "عادل ادهم كان اسمه اي في فيلم الراقصه والطبال",
+    "answer": "ناصح"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور بركات في فيلم سلام يا صاحبي",
+    "answer": "سعيد صالح"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مصطفي خاطر كان اسمه اي في فيلم هروب اضطراري",
+    "answer": "يوسف محمد عثمان"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد امام في فيلم لص بغداد كان اسمه اي",
+    "answer": "يوسف الراوي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "ياسمين صبري كان اسمها اي في مسلسل الاسطورة",
+    "answer": "تمارا"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حنان ترك كانت ماذونه في مسلسل اي",
+    "answer": "نونه المأذونه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حنان مطاوع كان اسمها اي في مسلسل ازمه سكر",
+    "answer": "هناء"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور جوز اخت احمد عيد في فيلم ياباني اصلي",
+    "answer": "محمد ثروت"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل شخصيه (مسكر) في مسلسل ابن حلال",
+    "answer": "حمزة العيلي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "لطفي لبيب كان اسمه اي في فيلم السفاره في العماره",
+    "answer": "ديفيد كوهين"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حسن حسني كان شغال اي في فيلم الناظر",
+    "answer": "وكيل مدرسه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسعاد يونس كان اسمها اي في مسلسل السقوط في بئر سبع",
+    "answer": "نرجس محمود عبد المنعم"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "عادل امام كان اسمه اي في مسرحيه مدرسه المشاغبين",
+    "answer": "بهجت الاباصيري"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد هنيدي كان اسمه اي في فيلم الانس والنمس",
+    "answer": "تحسين الشبراوي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "كريم فهمي كان طالع ابو مين في فيلم علي بابا",
+    "answer": "ايتن عامر"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد لطفي كان اسمه اي في فيلم عيال حبيبه",
+    "answer": "بيجامه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور حازم حازم في فيلم الباشا تلميذ",
+    "answer": "محمد لطفي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد رجب كان عامل شخصيه اي في فيلم الحفله",
+    "answer": "الرائد فاروق عبد الكريم"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسعاد يونس كان اسمها اي في فيلم المتسول",
+    "answer": "عايده"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد صبحي كان اسمه اي في مسرحيه سكه السلامه",
+    "answer": "قرني"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "طلعت زكريا كان اسمه اي في فيلم حريم كريم",
+    "answer": "ماجد"
+  },
+   
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مصطفي قمر كان اسمه اي في مسلسل فارس بلا جواز",
+    "answer": "فارس"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "هاني رمزي كان اسمه اي في فيلم نمس بوند",
+    "answer": "شريف النمس"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حمدي المرغني كان اسمه اي في فيلم حمله فرعون",
+    "answer": "حتاته"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "كريم عبد العزيز كان اي الاسم اللي الشله سميتهولو",
+    "answer": "كابو"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد سعد عمل دور جزار في فيلم اي",
+    "answer": "بوحه"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "محمد هنيدي كان اسمه اي في فيلم فول الصين العظيم",
+    "answer": "محي الشرقاوي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور شوق في فيلم بنات العم",
+    "answer": "احمد فهمي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور توماس في مسلسل الكبير",
+    "answer": "محمد شاهين"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "حاتم صلاح كان اسمه اي في مسلسل الكبير اوي ",
+    "answer": "نفادي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اسر ياسين كان اسمه اي في مسلسل قلبي ومفتاحه",
+    "answer": "محمد عزت"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "عمرو سعد كان اسمه اي في فيلم اسوار القمر",
+    "answer": "رشيد"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "احمد الفيشاوي كان اسمه اي في فيلم الحاسه السابعه",
+    "answer": "يحيي المصري"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "احمد حلمي كان اسمه اي في فيلم مطب صناعي",
+    "answer": "ميمي"
+  },
+  
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور روكي في فيلم كلب بلدي",
+    "answer": "احمد فهمي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور رمضان السكري في مسرحيه العيال كبرت",
+    "answer": "حسن مصطفي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور بهيج في فيلم طير انت",
+    "answer": "احمد مكي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (مجيده) في مسلسل راجل وست ستات؟",
+    "answer": "مها ابو عوف"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (رافت)في فيلم بوبوس",
+    "answer": "اشرف عبد الباقي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (دبشه)في فيلم لخمه راس",
+    "answer": "سامح حسين"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (عاطف) في فيلم الناظر",
+    "answer": "احمد حلمي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (فطين) في فيلم حراميه في تايلاند",
+    "answer": "ماجد الكدواني"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (خيرت بيه)في فيلم ذكي شان",
+    "answer": "حسن كامي"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (ابراهيم سردينه) في مسلسل لن اعيش في جلباب ابي",
+    "answer": "عبد الرحمن ابو زهره"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (شهد) في مسلسل الاسطورة",
+    "answer": "مي عمر"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "اللي عمل دور (مؤنس )في مسلسل لعبه نيوتن",
+    "answer": "محمد فراج"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (عبير) في مسلسل البرنس ",
+    "answer": "رحاب الجمل"
+  },
+   {
+    "category_id": "cat_02",
+    "category_name": "شخصية من فيلم أو مسلسل",
+    "card_theme": "cinema_ticket",
+    "ui_mode": "character_guess",
+    "timer_seconds": 60,
+    "points": 1,
+    "main_prompt": "مين اللي عمل دور (معتز) في فيلم ظرف طارق؟",
+    "answer": "مجدي كامل "
+  }
+  
+]
